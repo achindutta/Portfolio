@@ -9,6 +9,6 @@ One-page portfolio site. Plain HTML, CSS and JavaScript, with no build step or d
 
 To preview, open `index.html` in a browser.
 
-To host with GitHub Pages: Settings > Pages > Deploy from a branch > `main` / root.
+Live site: https://achin-dutta-portfolio.vercel.app/ (Vercel republishes on every push to `main`).
 
 Fonts: Bricolage Grotesque and Inter, both under the SIL Open Font License.
